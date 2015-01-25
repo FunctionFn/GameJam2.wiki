@@ -6,6 +6,8 @@ ENTER_HUNGER "With every year my tummy rumbles gain a decible."
 
 ENTER_HUNGER "Is it Tuesday? I thought it was Tapioca tuesday?"
 
+ENTER_HUNGER "A bird in the hand is worth two in the bush - quail, I hope."
+
 EXIT_HUNGER "Mmmm, nothing is worse than that peckerhead of a mother-in-law's meatloaf was."
 
 EXIT_HUNGER "I'm full of apple sauce!"
