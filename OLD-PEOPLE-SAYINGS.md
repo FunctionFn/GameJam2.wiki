@@ -24,10 +24,10 @@ EXIT_COMFORT "Too much rest makes you lazy - like the millenials."
 
 EXIT_COMFORT "Lord almighty, I feel refreshed!"
 
-ENTER_ENTERTAINMENT "I hope it isn't Citizen Kane again!"
+ENTER_ENTERTAINMENT "I hope it isn't that damn rosebud film again!"
 
 ENTER_ENTERTAINMENT "I do love watching virile young thesbians!"
 
 EXIT_ENTERTAINMENT "I haven't felt that excited since the war!"
 
-EXIT_ENTERTAINMENT "
+EXIT_ENTERTAINMENT "In my day, all the movies were 2D!"
