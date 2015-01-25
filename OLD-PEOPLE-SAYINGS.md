@@ -18,6 +18,10 @@ EXIT_HUNGER "That garlic . . .  But better to have bad breath than no breath at 
 
 ENTER_HEALTH "Ahh-hh, this cold sets my joints to creakin'."
 
+ENTER_HEALTH "Will this hip ever be what it once was?"
+
+ENTER_HEALTH "I wish I was still up to crossfit."
+
 ENTER_HEALTH "I'm just not as limber as I once was."
 
 EXIT_HEALTH "Good as new!"
