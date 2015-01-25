@@ -42,11 +42,33 @@ ENTER_HEALTH "I wish I still felt up to crossfit."
 
 ENTER_HEALTH "I'm just not as limber as I once was."
 
+ENTER_HEALTH "I've got a backlog of pot pies I gotta start working off."
+
+ENTER_HEALTH "GET RIPPED!"
+
+ENTER_HEALTH "To the water tread-mill!" 
+
+ENTER_HEALTH "Soon my top-speed will be one kilometer per hour!"
+
 EXIT_HEALTH "Good as new!"
 
 EXIT_HEALTH "I'm ready for another round of fisticuffs in the canteen!"
 
 EXIT_HEALTH "Age is a state of mind!"
+
+EXIT_HEALTH "Nobody mess with this BAMF."
+
+EXIT_HEALTH "Time to impress some sweet honeys" 
+
+EXIT_HEALTH "I AM THE LAW!" 
+
+EXIT_HEALTH "I'm pooped."
+
+EXIT_HEALTH "Don't mess with me."
+
+ENTER_COMFORT "Taking the day off. Every day off." 
+
+ENTER_COMFORT "A retired colonel deserves a little rest."
 
 ENTER_COMFORT "Ohh-hh it's just so cold in here - I need a blanket."
 
