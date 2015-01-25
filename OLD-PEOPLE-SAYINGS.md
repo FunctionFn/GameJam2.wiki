@@ -53,3 +53,5 @@ ENTER_MEDS "I feel woozy - maybe I should get to that infirmary.
 EXIT_MEDS "Nothing's as good as that morphine they gave us back in the war."
 
 EXIT_MEDS "Is everything rippling to anyone else?"
+
+EXIT_MEDS "Maybe it was better when I couldn't remember."
