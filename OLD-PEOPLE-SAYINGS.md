@@ -41,3 +41,11 @@ ENTER_ENTERTAINMENT "I do love watching all those hotsy-totsy thesbians!"
 EXIT_ENTERTAINMENT "I haven't felt that excited since the war!"
 
 EXIT_ENTERTAINMENT "In my day, all the pictures were 2D!"
+
+ENTER_MEDS "My favorite meal of the day!"
+
+ENTER_MEDS "I feel woozy - maybe I should get to that infirmary. 
+
+EXIT_MEDS "Nothing's as good as that morphine they gave us back in the war."
+
+EXIT_MEDS "Is everything rippling to anyone else?"
