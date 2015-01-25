@@ -10,6 +10,8 @@ EXIT_HUNGER "Mmmm, nothing is worse than that peckerhead of a mother-in-law's me
 
 EXIT_HUNGER "I'm full of apple sauce!"
 
+EXIT_HUNGER "Gluttony kills more than the sword!"
+
 ENTER_HEALTH "Ahh-hh, this cold sets my joints to creakin'."
 
 ENTER_HEALTH "I'm just not as limber as I once was."
