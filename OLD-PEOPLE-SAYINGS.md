@@ -28,7 +28,7 @@ EXIT_COMFORT "Lord almighty, I feel refreshed!"
 
 ENTER_ENTERTAINMENT "I hope it isn't that damn rosebud film again!"
 
-ENTER_ENTERTAINMENT "I do love watching virile young thesbians!"
+ENTER_ENTERTAINMENT "I do love watching all those hotsy totsy thesbians!"
 
 EXIT_ENTERTAINMENT "I haven't felt that excited since the war!"
 
