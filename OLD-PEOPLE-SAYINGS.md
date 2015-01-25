@@ -40,4 +40,4 @@ ENTER_ENTERTAINMENT "I do love watching all those hotsy-totsy thesbians!"
 
 EXIT_ENTERTAINMENT "I haven't felt that excited since the war!"
 
-EXIT_ENTERTAINMENT "In my day, all the movies were 2D!"
+EXIT_ENTERTAINMENT "In my day, all the pictures were 2D!"
