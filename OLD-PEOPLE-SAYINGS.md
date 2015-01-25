@@ -2,13 +2,21 @@
 
 ENTER_HUNGER "I hope they've got that giggle water to go with my bread."
 
-ENTER_HUNGER "With every year my tummy rumbles gain a decible."
+ENTER_HUNGER "With every year my tummy rumble gain a decible."
 
 ENTER_HUNGER "Is it Tuesday? I thought it was Tapioca tuesday?"
 
-ENTER_HUNGER "A bird in the hand is worth two in the bush - quail, I hope."
+ENTER_HUNGER "A bird in the hand is worth two in the bush - quail in hand, I hope."
 
-EXIT_HUNGER "Mmmm, nothing is worse than that peckerhead of a mother-in-law's meatloaf was."
+ENTER_HUNGER "So glad to be off the feeding tube!"
+
+ENTER_HUNGER "I am saving the potatoes from the canteen to make me some liquor."
+
+ENTER_HUNGER "I'm always rearin' for some supper!"
+
+ENTER_HUNGER "
+
+EXIT_HUNGER "Mmmm, anything's better than that peckerhead of a mother-in-law's meatloaf was."
 
 EXIT_HUNGER "I'm full of apple sauce!"
 
