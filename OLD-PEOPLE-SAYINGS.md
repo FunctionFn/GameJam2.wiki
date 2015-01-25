@@ -20,6 +20,8 @@ EXIT_HEALTH "Good as new!"
 
 EXIT_HEALTH "I'm ready for another round of fisticuffs in the canteen!"
 
+EXIT_HEALTH "Age is a state of mind!"
+
 ENTER_COMFORT "Ohh-hh it's just so cold in here - I need a blanket."
 
 ENTER_COMFORT "Resting these old bones makes me feel just a little slice of heaven!"
