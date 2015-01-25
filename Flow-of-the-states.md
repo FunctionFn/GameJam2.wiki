@@ -23,10 +23,16 @@ Stats are not states, someone please find a better word.
   4. The announcement creates a threshold modifier that each character adds to it's own threshold, for the chosen stat for the day. This creates the total threshold.
   5. The priority of the stat is the total NPC threshold subtracted from the global threshold.
   6. The character chooses the activity with the highest priority that has room for him. The values should be ascending based on highest priority mapped to the most depleted value. 
+
 5. The character goes to the designated room. 
+
 6. There is a chance that the character will just start an odd activity (*should we base this on faith -M?)
   1. If this happens there's a chance that it will leave this state back to the decision (*How do we tie this in to the clock? -M)
+
 7. If the room is still available he enters the state.
-10. If not decides to do another activity.
-11. When the night comes stop what you're doing and go back to sleep.
-12. Check a stat to be determined to see if we can allow characters to return or to disappear. 
+
+8. If not decides to do another activity.
+
+9. When the night comes stop what you're doing and go back to sleep.
+
+10. Check a stat to be determined to see if we can allow characters to return or to disappear. 
