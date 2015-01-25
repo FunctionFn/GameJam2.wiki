@@ -2,9 +2,9 @@
 
 ENTER_HUNGER "I hope they've got that giggle water to go with my bread."
 
-ENTER_HUNGER "With every year my tummy rumble gain a decible."
+ENTER_HUNGER "With every year my tummy rumble gains a decible."
 
-ENTER_HUNGER "Is it Tuesday? I thought it was Tapioca tuesday?"
+ENTER_HUNGER "Is it Tuesday? I think it might be Tapioca tuesday? I oughta check."
 
 ENTER_HUNGER "A bird in the hand is worth two in the bush - quail in hand, I hope."
 
@@ -14,7 +14,15 @@ ENTER_HUNGER "I am saving the potatoes from the canteen to make me some liquor."
 
 ENTER_HUNGER "I'm always rearin' for some supper!"
 
-ENTER_HUNGER "
+ENTER_HUNGER "I could eat a horse!"
+
+ENTER_HUNGER "I'm only on a diet when I'm waiting for the steak to cook."
+
+EXIT_HUNGER "Beans, beans the musical fruit . . . "
+
+EXIT_HUNGER "Belch."
+
+EXIT_HUNGER "Ever since fifty-two, food's been more important than . . . anything else."
 
 EXIT_HUNGER "Mmmm, anything's better than that peckerhead of a mother-in-law's meatloaf was."
 
@@ -23,6 +31,8 @@ EXIT_HUNGER "I'm full of apple sauce!"
 EXIT_HUNGER "Gluttony kills more than the sword!"
 
 EXIT_HUNGER "That garlic . . .  But better to have bad breath than no breath at all!"
+
+EXIT_HUNGER "The food here is terrible . . . and the portions are too small."
 
 ENTER_HEALTH "Ahh-hh, this cold sets my joints to creakin'."
 
