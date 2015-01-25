@@ -1,5 +1,7 @@
 # GameJam2
 
+ENTER_HUNGER "I hope they've got that giggle water to go with my bread."
+
 ENTER_HUNGER "With every year my tummy rumbles gain a decible."
 
 ENTER_HUNGER "Is it Tuesday? I thought it was Tapioca tuesday?"
