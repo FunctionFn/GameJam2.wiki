@@ -50,6 +50,8 @@ ENTER_HEALTH "To the water tread-mill!"
 
 ENTER_HEALTH "Soon my top-speed will be one kilometer per hour!"
 
+ENTER_HEALTH "Dance your booty off!"
+
 EXIT_HEALTH "Good as new!"
 
 EXIT_HEALTH "I'm ready for another round of fisticuffs in the canteen!"
