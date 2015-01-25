@@ -12,6 +12,8 @@ EXIT_HUNGER "I'm full of apple sauce!"
 
 EXIT_HUNGER "Gluttony kills more than the sword!"
 
+EXIT_HUNGER "That garlic . . .  But better to have bad breath than no breath at all!"
+
 ENTER_HEALTH "Ahh-hh, this cold sets my joints to creakin'."
 
 ENTER_HEALTH "I'm just not as limber as I once was."
